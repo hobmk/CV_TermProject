@@ -36,3 +36,29 @@ outputs/figures/*
 *.pt
 *.pth
 *.ckpt
+
+# JKX replication - local data and generated artifacts
+/JKX_Replication/data/
+/JKX_Replication/outputs/
+/JKX_Replication/logs/
+/JKX_Replication/cvpr_regenerated_figures/
+/JKX_Replication/final_research_results.zip
+
+# Legacy exploratory experiments
+/exploratory/
+
+# Large datasets and checkpoints
+*.dat
+*.npy
+*.npz
+*.feather
+*.parquet
+*.pkl
+*.pt
+*.pth
+*.ckpt
+
+# Temporary files
+*.log
+__pycache__/
+.ipynb_checkpoints/
