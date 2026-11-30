@@ -1,14 +1,7 @@
-﻿numpy
+# Install PyTorch separately for your platform (see README).
+numpy
 pandas
-yfinance
-matplotlib
-mplfinance
-Pillow
+pyarrow
+scipy
 scikit-learn
-timm
-einops
-tensorboard
-tqdm
-PyYAML
-pytest
-ruff
+matplotlib

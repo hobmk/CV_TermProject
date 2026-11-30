@@ -1,0 +1,12 @@
+{
+  "criterion": "max_monthly_rank_ic",
+  "tie_break": "min_validation_loss",
+  "screen_seed": 42,
+  "expected_months": 94,
+  "train_hash": "f08024e76c449a227e3a1b6a10b2529d002834b371cfd96ca0af47bdbe09292d",
+  "val_hash": "a11369d1f12a7f1900fddab25703b7c3cbb7b5bf6bc2174dd352b63d9717d8ec",
+  "selected": {
+    "vanilla_vit": "T3",
+    "day_aligned_vit": "T3"
+  }
+}
